@@ -25,7 +25,7 @@ Selection must be made to continue
  - If player misses AI ship, end turn
  - if AI has no ships left end turn
 
-AI's turn
+**AI's turn**
  - Must have 1 space on any ship not hit
  - Must select a space on the grid
  - Cant choose a spot twice
@@ -33,12 +33,14 @@ AI's turn
  - If misses players ship then ends turn
  - If player has no ships left end turn
 
+**End Game**
+
 If all players ships are destroyed
  - end game with "AI wins"
 
 If all AI ships are destroyed
  - end game with "Player Wins"
 
-If play again is selected
+**If play again is selected**
  - Alternate who went first
  - Use same difficulty
