@@ -9,6 +9,8 @@ AI sets battle ships
  - They all must be placed
 
 Coin flip who goes first
+ - if correct guess player goes first
+ - in incorrect AI goes first
 
 Players turn
  - Must have 1 space not hit
@@ -29,3 +31,7 @@ If all players ships are destroyed
 
 If all AI ships are destroyed
  - end game with "Player Wins"
+
+If play again is selected
+ - Alternate who went first
+ - Use same difficulty
