@@ -15,12 +15,17 @@ Players turn
  - Must select a space on the grid
  - Cant select a space already chosen
  - If hits AI ship, player goes again
+ - if AI has no ships left end turn
 
 AI's turn
  - Must have 1 space not hit
  - Must select a space on the grid
  - Cant choose a spot twice
  - If hits players ship then goes again
- - If player has 
+ - If player has no ships left end turn
 
-If player has all ships des
+If all players ships are destroyed
+ - end game with "AI wins"
+
+If all AI ships are destroyed
+ - end game with "Player Wins"
