@@ -1,1 +1,1 @@
-![Flow Chart](Resources/Images/Flow_Chart.png) image 1
+![Flow Chart](Resources/Images/Flow_Chart.PNG)
