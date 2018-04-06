@@ -1,4 +1,4 @@
-** Description of each file **
+**Description of each file**
   
 
 _battleships_  
@@ -116,299 +116,170 @@ Code for startup animation
   
    
 
-battleships – Debug - bin - Resources - bundles 
+_battleships – Debug - bin - Resources - bundles_
 
-FileDialog.txt 
+FileDialog.txt - Loads file explorer image and sounds 
 
-Loads file explorer image and sounds 
-
-splash.txt 
-
-Loads images used in splash screen 
+splash.txt - Loads png used in splash screen 
 
  
 
-battleships - Debug - bin - Resources - fonts 
+_battleships - Debug - bin - Resources - fonts_
 
-arial.ttf 
+arial.ttf - Font file 
 
-Font file 
+cour.ttf - Font file 
 
-cour.ttf 
+ffaccess.ttf - Font file 
 
-Font file 
-
-ffaccess.ttf 
-
-Font file 
-
-maven_pro_regular.ttf 
-
-Font file 
+maven_pro_regular.ttf - Font file 
 
  
 
-battleships - Debug - bin - Resources - images 
+_battleships - Debug - bin - Resources - images_
 
-deploy.jpg 
+deploy.jpg - Image of no ships deployed 
 
-Image of no ships deployed 
+deploy_button_hl.png - Image of slot once shi pis deployed 
 
-deploy_button_hl.png 
+deploy_dir_button_horiz.png - Image of horizontal selected 
 
-Image of slot once shi pis deployed 
+deploy_dir_button_vert.png - Image of vertical selected 
 
-deploy_dir_button_horiz.png 
+deploy_play_button.png - Image of play button 
 
-Image of horizontal selected 
+deploy_randomize_button.png - Image randomize button 
 
-deploy_dir_button_vert.png 
+discover.jpg - Image of plain playing screen 
 
-Image of vertical selected 
+explosion.png - Image of all the explosion step 
 
-deploy_play_button.png 
+fdFile.png - Image of a file icon 
 
-Image of play button 
+fdFolder.png - Image of a folder icon 
 
-deploy_randomize_button.png 
+FileDialog_Active.png - Image of file screen active 
 
-Image randomize button 
+FileDialog_Background.png - Image of file screen in background 
 
-discover.jpg 
+FileDialog_Inactivit.png - Image of file screen inactive 
 
-Image of plain playing screen 
+FileDialog_Scroll.png - Image of scroll bar 
 
-explosion.png 
+FileDialog_ScrollSmall.png - Image of small scroll bar 
 
-Image of all the explosion step 
+loader_empty.png - Image loader empty 
 
-fdFile.png 
+loader_full.png - Image loader full 
 
-Image of a file icon 
+main_page.jpg - Image of amin page 
 
-fdFolder.png 
+ship_deploy_horiz_1.png - Image of ship 1 horizontal 
 
-Image of a folder icon 
+ship_deploy_horiz_2.png - Image of ship 2 horizontal 
 
-FileDialog_Active.png 
+ship_deploy_horiz_3.png - Image of ship 3 horizontal 
 
-Image of file screen active 
+ship_deploy_horiz_4.png - Image of ship 4 horizontal 
 
-FileDialog_Background.png 
+ship_deploy_horiz_5.png - Image of ship 5 horizontal 
 
-Image of file screen in background 
+ship_deploy_vert_1.png - Image of ship 1 vertical 
 
-FileDialog_Inactivit.png 
+ship_deploy_vert_2.png - Image of ship 2 vertical 
 
-Image of file screen inactive 
+ship_deploy_vert_3.png - Image of ship 3 vertical 
 
-FileDialog_Scroll.png 
+ship_deploy_vert_4.png - Image of ship 4 vertical 
 
-Image of scroll bar 
+ship_deploy_vert_5.png - Image of ship 5 vertical 
 
-FileDialog_ScrollSmall.png 
+splash.png - Image of all splash effects 
 
-Image of small scroll bar 
+SplashBack.png - Image  
 
-loader_empty.png 
+Swinburne.jpg - Image of swinburne logo 
 
-Image loader empty 
+SwinGameAni.jpg - Image of swin game animation 
 
-loader_full.png 
-
-Image loader full 
-
-main_page.jpg 
-
-Image of amin page 
-
-ship_deploy_horiz_1.png 
-
-Image of ship 1 horizontal 
-
-ship_deploy_horiz_2.png 
-
-Image of ship 2 horizontal 
-
-ship_deploy_horiz_3.png 
-
-Image of ship 3 horizontal 
-
-ship_deploy_horiz_4.png 
-
-Image of ship 4 horizontal 
-
-ship_deploy_horiz_5.png 
-
-Image of ship 5 horizontal 
-
-ship_deploy_vert_1.png 
-
-Image of ship 1 vertical 
-
-ship_deploy_vert_2.png 
-
-Image of ship 2 vertical 
-
-ship_deploy_vert_3.png 
-
-Image of ship 3 vertical 
-
-ship_deploy_vert_4.png 
-
-Image of ship 4 vertical 
-
-ship_deploy_vert_5.png 
-
-Image of ship 5 vertical 
-
-splash.png 
-
-Image of all splash effects 
-
-SplashBack.png 
-
-Image  
-
-Swinburne.jpg 
-
-Image of swinburne logo 
-
-SwinGameAni.jpg 
-
-Image of swin game animation 
-
-SwinGameAni.png 
-
-Image of another swin game animation 
+SwinGameAni.png - Image of another swin game animation 
 
  
 
-Battleships - bin - Resources - panels 
+_Battleships - bin - Resources - panels_
 
-FileDialog.txt 
-
-Loads bitmaps for the panel 
+FileDialog.txt - Loads bitmaps for the panel 
 
  
 
-battleships - Debug - bin - Resources - sounds 
+_battleships - Debug - bin - Resources - sounds_
 
-error.wav 
+error.wav - Sound played when incorrect placement 
 
-Sound played when incorrect placement 
+hit.wav - Sound played when a ship is hit 
 
-hit.wav 
+horrordrone.mp3 - Sound file 
 
-Sound played when a ship is hit 
+lose.wav - Game over lose sound 
 
-horrordrone.mp3 
+sink.wav - Sound played when a ship is sunk 
 
-Sound file 
+SwinGameStart.ogg - Startup sound 
 
-lose.wav 
+SwinGameStart.wav - Startup sound 
 
-Game over lose sound 
+watershot.wav - Splash sound 
 
-sink.wav 
+winner.wav - Game over win sound 
 
-Sound played when a ship is sunk 
+ 
+_battleships - lib_
 
-SwinGameStart.ogg 
+godly - folder 
 
-Startup sound 
+mac - folder 
 
-SwinGameStart.wav 
+sdl13 - folder 
 
-Startup sound 
+win - folder 
 
-watershot.wav 
+Cygpath - Some coding 
 
-Splash sound 
+SwinGame.dll - Shared library 
 
-winner.wav 
-
-Game over win sound 
+SwinGame.dll.mdb - License for SwinGame.dll library 
 
  
 
-battleships - lib 
+_battleships - lib - Godly_
 
-godly 
-
-folder 
-
-mac 
-
-folder 
-
-sdl13 
-
-fodler 
-
-win 
-
-folder 
-
-Cygpath 
-
-Some coding 
-
-SwinGame.dll 
-
-Shared library 
-
-SwinGame.dll.mdb 
-
-License for SwinGame.dll library 
+libSGSDK.dylib - Mach-O dynamic library  
 
  
 
-battleships - lib - Godly 
+_battleships - lib - Mac_
 
-libSGSDK.dylib 
-
-Mach-O dynamic library  
+libSGSDK.dylib - Mach-O dynamic library 
 
  
 
-battleships - lib - Mac 
+_battleships - lib - Sdl13_
 
-libSGSDK.dylib 
-
-Mach-O dynamic library 
+libSGSDK.dylib - Mach-O dynamic library 
 
  
 
-battleships - lib - Sdl13 
+_battleships - lib - win_
 
-libSGSDK.dylib 
+Jpeg.dll - Shared library 
 
-Mach-O dynamic library 
+Libfreetype-6.dll - Shared library 
 
- 
+Libogg-0.dll - Shared library 
 
-battleships - lib - win 
+Libpng12-0.dll - Shared library 
 
-Jpeg.dll 
-
-Shared library 
-
-Libfreetype-6.dll 
-
-Shared library 
-
-Libogg-0.dll 
-
-Shared library 
-
-Libpng12-0.dll 
-
-Shared library 
-
-Libpng13.dll 
-
-Shared library 
+Libpng13.dll - Shared library 
 
 Libtiff-3.dll 
 
