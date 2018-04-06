@@ -1,7 +1,7 @@
 ** Description of each file **
   
-  
-_battleships_
+
+_battleships_  
   
   
 bin - Folder 
