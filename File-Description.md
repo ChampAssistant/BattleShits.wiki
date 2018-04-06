@@ -1,9 +1,9 @@
 ** Description of each file **
-
-
+  
+  
 _battleships_
-
-
+  
+  
 bin - Folder 
 
 lib - Folder 
@@ -27,13 +27,13 @@ Out.txt - Text file of legal stuff
 README.MD - Text file of basic instructions 
 
 Run.sh - Runs the game 
-
-
+  
+  
 _battleships - Bin_
 
 debug - folder 
-
- 
+  
+   
 _battleships - bin - Debug _
 
 Resources - Folder  
@@ -81,8 +81,8 @@ smpeg.dll - Shared library
 swinGame.dll - Shared library 
 
 zlib1.dll - Shared library 
-
- 
+  
+   
 _battleships - Debug - Bin - Resources _
 
 animations - folder 
@@ -102,8 +102,8 @@ highscore.txt - Word file with names and highscores
 SwinGame.icns - 
 
 SwinGame.ico - Icon file
-
-
+  
+  
 _battleships - Debug - Bin - Resources - animations _
 
 splash.txt 
@@ -113,8 +113,8 @@ Code for splash animation
 startup.txt 
 
 Code for startup animation 
-
- 
+  
+   
 
 battleships – Debug - bin - Resources - bundles 
 
